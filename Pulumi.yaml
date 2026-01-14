@@ -1,0 +1,11 @@
+name: pulumi-prj
+description: resources
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: python
